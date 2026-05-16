@@ -13,6 +13,20 @@ A beginner-friendly React learning repo covering components, props, state, hooks
 - How to fetch async data from an API
 - How to handle loading, error, and success states
 
+## Installing Node.js and npm
+
+This project requires **Node.js** and **npm**.
+
+`npm` comes automatically installed with Node.js, so you usually only need to install Node.js.
+
+### Check if Node.js and npm are already installed
+
+Open a terminal and run:
+
+```bash
+node -v
+npm -v
+
 ## Getting Started
 
 ```bash
